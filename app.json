@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Tandem",
+    "slug": "tandem-collaborative-development-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F4F6FB"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F6FB"
+      },
+      "package": "com.tandem.collaborativedevelopmentmanager"
+    }
+  }
+}
